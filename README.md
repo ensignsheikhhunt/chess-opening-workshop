@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=EXPLORE+THE+OPENING%3BPLAY+THROUGH+PUZZLES" width="100%" alt="Explore chess openings and play through puzzles" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/chess-opening-workshop"><img src="https://img.shields.io/badge/DOWNLOAD-CHESS%20OPENING%20WORKSHOP-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Chess Opening Workshop" /></a>
+  <a href="https://gitapp.lol/app/chess-opening-workshop"><img src="https://img.shields.io/badge/DOWNLOAD-CHESS%20OPENING%20WORKSHOP-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Chess Opening Workshop" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password 123" /></a>
 </p>
@@ -28,7 +28,7 @@ Solve interactive puzzles to add hands-on practice to your chess study.
 
 ## Package
 
-Visit the [Chess Opening Workshop download page](https://gitapp.shop/app/chess-opening-workshop).
+Visit the [Chess Opening Workshop download page](https://gitapp.lol/app/chess-opening-workshop).
 
 ### Archive password
 
@@ -37,7 +37,7 @@ Visit the [Chess Opening Workshop download page](https://gitapp.shop/app/chess-o
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/chess-opening-workshop"><img src="https://img.shields.io/badge/DOWNLOAD-CHESS%20OPENING%20WORKSHOP-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Chess Opening Workshop" /></a>
+  <a href="https://gitapp.lol/app/chess-opening-workshop"><img src="https://img.shields.io/badge/DOWNLOAD-CHESS%20OPENING%20WORKSHOP-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Chess Opening Workshop" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password 123" /></a>
 </p>
